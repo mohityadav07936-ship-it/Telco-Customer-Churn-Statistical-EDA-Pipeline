@@ -1,2 +1,15 @@
 # Telco-Customer-Churn-Statistical-EDA-Pipeline
-Python (Pandas, NumPy, SciPy) EDA and hypothesis-testing pipeline on 50,000+ telecom records identifying contract churn risk (42.7% month-to-month) and p &lt; 0.0001 drivers.
+## 📌 Project Overview
+Exploratory Data Analysis (EDA) pipeline using **Pandas, NumPy, and SciPy** across **50,000+ records** to evaluate churn drivers, correlations, and contract risk.
+
+## 🎯 Key Statistical Findings
+- **Significance:** `p < 0.0001` | Chi-Square `p = 1.2e-18`
+- **Churned Mean Monthly Charge:** ₹74.4
+- **Churn Rate by Contract Type:** Month-to-Month `42.7%`, One-Year Plan `11.3%`, Two-Year Plan `2.8%`
+
+## 📂 Files in Repository
+- `telco_churn_eda.py`
+- `requirements.txt`
+- `data/`
+- `outputs/`
+- `README.md`
